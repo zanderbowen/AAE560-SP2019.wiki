@@ -17,7 +17,7 @@ job_shop_work_orders().routing.Edges will contain the following information
 * PartDelivered - custom added boolean data used to indicate if the part was delivered
 * WorkComplete - custom added boolean data used to indicate that a specific Operation/Activity has been completed.
 
-Note: The above properties are individually accessible as follows: job_shop_work_orders(1).routing.Edges.Weight
+Note: The above properties are individually accessible as follows (e.g. link weight): job_shop_work_orders(1).routing.Edges.Weight
 
 For Evolution #1 the WorkOrder properties should only be accessible to:
 * Director
