@@ -7,6 +7,8 @@ Once the Director object see that a new Work Order object has been generated it 
 This is called routing because it holds the operations and their sequence.
 
 # Properties
+* Status (new, planning, in work, closed)
+
 Per the ProofConcept.m, the directed graph object can be accessed as follows:
 job_shop_work_orders(1).routing.Edges
 
