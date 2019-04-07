@@ -4,6 +4,7 @@ Once the Director object see that a new Work Order object has been generated it 
 
 This is called routing because it holds the operations and their sequence.
 
+# Properties
 Per the ProofConcept.m, the directed graph object can be accessed as follows:
 job_shop_work_orders(1).routing.Edges
 
@@ -23,6 +24,9 @@ job_shop_work_orders().routing.Edges will contain the following information
 * SV - custom data to hold schedule variance per operation
 
 Note: The above properties are individually accessible as follows (e.g. link weight): job_shop_work_orders(1).routing.Edges.Weight
+
+# Methods
+
 
 For Evolution #1 the WorkOrder properties should only be accessible to:
 * Director
