@@ -1,3 +1,6 @@
+# Owner
+Matt
+
 # Timing
 
 The biggest feature of the Main.m is the implementation of a synchronous timer.
