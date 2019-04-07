@@ -21,3 +21,4 @@ We hypothesize that job shop cost and schedule variance will be improved overall
 # Not in Scope
 * Schedule optimization program. I think we should stick with a simple scheduling process that can be repeated to test various topologies. While not most efficient I don't think that it is important in testing our hypothesis. If we run the same simulation on two different topologies than I think we are testing the hypothesis while not taking on more scope than we can handle. **I think improving schedule and cost variances are more likely to be due to schedule optimization algorithms than anything else. We may some return for a better communication network, but I am starting to doubt that idea the more I think about it.**
 * Let's not worry about cost of vendor supplied parts to reduce complexity.
+* Adding additional work capacity to meet higher demand. Assume that the director will just turn away the work to maintain model simplicity.
