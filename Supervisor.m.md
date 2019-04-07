@@ -2,7 +2,7 @@
 Zander
 
 # Properties
-Operational group - this should match the Activity lettering in the Work Order routing. Supervisor A manages machines in operational group A that perform A Activities.
+* Operational group - this should match the Activity lettering in the Work Order routing. Supervisor A manages machines in operational group A that perform A Activities.
 
 # Methods
 * Organize Machine Center operations so that each machine is assigned work. Tweak the JobShopSchedule object as necessary to assign work to individual machines.
