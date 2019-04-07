@@ -15,3 +15,4 @@ Jarod
 * Find vendor parts/ ask about other work
 * Perform work
 * Inform supervisor that work is complete and provide hours worked
+* Determine if the machine can be run based on time (e.g. working hours or overtime hours) - only work if the machine is scheduled to perform work
