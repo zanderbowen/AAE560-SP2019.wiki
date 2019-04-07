@@ -1,1 +1,1 @@
-![Initial Communication Network](https://imgur.com/QRd3hHC)
+![Initial Communication Network](https://i.imgur.com/QRd3hHC.png)
