@@ -1,5 +1,5 @@
 # Owner
-@mchrisler
+Matt
 
 # Properties
 * Goodwill - later this goodwill factor will manipulate the stochastic release of orders to the job shop, decreasing goodwill will equal a slower order rate
