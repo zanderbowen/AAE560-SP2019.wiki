@@ -20,3 +20,4 @@ For Evolution #1 the WorkOrder properties should only be accessible to:
 * Director
 * Receiving
 * Vendor
+* Supervisor
