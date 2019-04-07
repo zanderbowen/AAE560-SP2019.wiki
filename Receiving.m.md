@@ -1,3 +1,6 @@
+# Owner
+Anna
+
 # Properties
 * part_delivered - variable that only the Vendor class is able to read/write to telling receiving that they delivered a part for a specific work order and operation
 
