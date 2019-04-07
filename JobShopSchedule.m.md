@@ -1,3 +1,6 @@
+# Owner
+Zander
+
 I see the main point of this class as essentially holding all the work scheduled for the job shop. If this were to be graphed, it would look like a Gantt chart for all the work in the Job Shop.
 
 I see a property that is most likely 3-D array or similar that holds this information. Not every element in the array will be full, so care will need to be taken with its initialization. It is possible that a [Structure](https://www.mathworks.com/help/matlab/ref/struct.html) or [Cell Array](https://www.mathworks.com/help/matlab/cell-arrays.html) data type may better than just a strict array. I see the depth of the array as being each "Machine Center" (i.e. each alpha level entity) in the job shop and the rows being the Work Order/Operation to be worked and columns being the hours that the work is planned for.
