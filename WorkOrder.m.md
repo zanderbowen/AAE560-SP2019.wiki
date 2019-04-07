@@ -17,7 +17,7 @@ job_shop_work_orders(1).routing.Edges
 ## job_shop_work_orders().routing.Edges will contain the following information
 * EndNodes - the edge/link source and target node indices automatically created by MATLAB
 * Weight - edge/link weight automatically created by MATLAB
-* Activity - custom added data by director that is the name for the edge/link - I propose that this also correspond to the name of the Machine Center Group performing the work. If there are multiple machines than A.1 or something similar would be assigned to perform the work.
+* Operation/Activity - custom added data by director that is the name for the edge/link - I propose that this also correspond to the name of the Machine Center Group performing the work. If there are multiple machines than A.1 or something similar would be assigned to perform the work.
 * VendorPart - custom added boolean data used to indicate if an outside vendor must supply a part before the work can start
 * PartDelivered - custom added boolean data used to indicate if the part was delivered
 * WorkComplete - custom added boolean data used to indicate that a specific Operation/Activity has been completed.
