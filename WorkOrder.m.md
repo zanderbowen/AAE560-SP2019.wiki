@@ -7,7 +7,7 @@ This is called routing because it holds the operations and their sequence.
 Per the ProofConcept.m, the directed graph object can be accessed as follows:
 job_shop_work_orders(1).routing.Edges
 
-![https://i.imgur.com/gk6JGGb.png](Edges Table)
+![Edges Table](https://i.imgur.com/gk6JGGb.png)
 
 job_shop_work_orders().routing.Edges will contain the following information
 * EndNodes - the edge/link source and target node indices automatically created by MATLAB
