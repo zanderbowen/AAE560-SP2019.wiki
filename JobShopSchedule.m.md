@@ -10,3 +10,6 @@ In evolution #1, the following classes should only be able to read the schedule:
 * Director
 * Supervisor
 * Vendor (to know when to deliver the part)
+
+# Future Work
+A cool feature would be to show a Gantt chart that has planned work bars and then a status bar underneath that updates real time with the model. Kind of like the progress bar one would see in the Tracking Gantt in Microsoft Project.
