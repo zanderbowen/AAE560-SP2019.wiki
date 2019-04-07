@@ -5,3 +5,8 @@ I see a property that is most likely 3-D array or similar that holds this inform
 There will need to be a method that searches the WorkOrder array and extracts the operations from the routing. The routing link weights are the durations. Using due date and the routing network, the start dates and finish dates for each operation can be calculated.
 
 Each entry into the array should also identify the WorkOrder number that it came from, which is the index of the WorkOrder in the array of WorkOrder objects.
+
+In evolution #1, the following classes should only be able to read the schedule:
+* Director
+* Supervisor
+* Vendor (to know when to deliver the part)
