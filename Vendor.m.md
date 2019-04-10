@@ -2,8 +2,8 @@
 Jarod
 
 # Properties
-delivery_time (It creates a variable to hold the due date value for the part from the Work Order)
-part_delivered (flag of 0 or 1 that notifies everyone whether or not that part has been delivered)
+*delivery_time (It creates a variable to hold the due date value for the part from the Work Order)
+*part_delivered (flag of 0 or 1 that notifies everyone whether or not that part has been delivered)
 waiting_to_send (
 
 # Methods
