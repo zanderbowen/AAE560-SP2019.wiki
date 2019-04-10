@@ -2,8 +2,10 @@
 Jarod
 
 # Properties
+delivery_time (It creates a variable to hold the due date value for the part from the Work Order)
+part_delivered (flag of 0 or 1 that notifies everyone whether or not that part has been delivered)
+waiting_to_send (
 
 # Methods
-* Read Work orders to determine if a vendor supplied part is required - abstracted simplification of purchasing process
-* Read the schedule to determine when the part needs to be supplied (start date of the operation)
-* Notify the Receiving object that the part has been delivered (based on unique WO identifier and Activity)
+* checkWorkOrder (Read Work orders to determine if a vendor supplied part is required)
+* sendVendorPart (wait for the global time to equal delivery time then send the part and reset the flags as well as setting part_delivered to 1 so that others will know that its sent to receiving.
