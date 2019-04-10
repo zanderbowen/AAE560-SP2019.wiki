@@ -12,8 +12,9 @@ Jarod
 * warning_flag - lets the supervisor know that know machines are working
 
 # Methods
-* Check to ensure the vendor parts have been delivered
-* Find vendor parts/ ask about other work
-* Perform work
+* _Check to ensure the vendor parts have been delivered (Haven't added this part yet)_
+* _Find vendor parts/ ask about other work (Haven't added this part yet)_
+* Perform work and update the work order in hour increments
+* Flag the supervisor if no machines can run
 * Inform supervisor that work is complete and provide hours worked
-* Determine if the machine can be run based on time (e.g. working hours or overtime hours) - only work if the machine is scheduled to perform work
+* Determine if the machine can be run based on max allowed work time - only work if the machine is scheduled to perform work
