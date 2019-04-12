@@ -17,6 +17,7 @@ We hypothesize that job shop cost and schedule variance will be improved overall
 * The use of overtime to meet delivery dates. In my mind, this is the knob to turn to maintain customer goodwill.
 * We need to perform some literature research on customer goodwill.
 * Time is the penalty paid for a poor communication network. We use the network I proposed earlier, as the basis, and for each link traversed with a question and returned with an answer penalizes work one hour.
+* To eliminate the resource leveling problem, can we just model the shop by pushing one work order through at a time? This coupled with serial operations could significantly reduce the model complexity.
 
 # Not in Scope
 * Schedule optimization program. I think we should stick with a simple scheduling process that can be repeated to test various topologies. While not most efficient I don't think that it is important in testing our hypothesis. If we run the same simulation on two different topologies than I think we are testing the hypothesis while not taking on more scope than we can handle. **I think improving schedule and cost variances are more likely to be due to schedule optimization algorithms than anything else. We may some return for a better communication network, but I am starting to doubt that idea the more I think about it.**
