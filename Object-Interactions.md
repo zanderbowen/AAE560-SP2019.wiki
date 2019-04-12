@@ -19,4 +19,4 @@
 
 ## Receiving - Vendor
 * Vendors don't typically give advance notice to the job shop that parts will be late. An improved communication protocol would be to give receiving a heads up that parts will be late so that communication to locate parts can be avoided and a different job can be worked.
-* Here is where having stocked parts can be useful (emergent behavior) it allows productive work to be performed while waiting on a vendor to deliver parts.
+* Here is where having stocked parts can be useful (emergent behavior) it allows productive work to be performed while waiting on a vendor to deliver parts. I think we will want the vendors on average to delivery parts 10%??? earlier than they are needed.
